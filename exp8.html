@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile Cards</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    /* Flex container that holds all cards */
+    .container {
+      display: flex;
+      flex-direction: row;        /* cards side by side */
+      justify-content: center;    /* center horizontally */
+      align-items: center;        /* center vertically */
+      flex-wrap: wrap;            /* go to next line if no space */
+      gap: 20px;
+      min-height: 80vh;
+    }
+
+    /* Each card is also a flex box, arranged top to bottom */
+    .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 200px;
+      padding: 20px;
+      background-color: rgb(255, 255, 255);
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Round circle with initials */
+    .avatar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background-color: #007bff;
+      color: white;
+      font-weight: bold;
+    }
+
+    .card h3 {
+      margin-bottom: 5px;
+    }
+
+    .card p {
+      margin: 3px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Student Profile Cards</h2>
+
+  <div class="container">
+
+    <div class="card">
+      <div class="avatar">JK</div>
+      <h3>Jeet Kumar</h3>
+      <p>B.Tech - CSE</p>
+      <p>Roll No: 21CS1007</p>
+      <p>1st Year</p>
+    </div>
+
+    <div class="card">
+      <div class="avatar">AR</div>
+      <h3>Asha Rani</h3>
+      <p>B.Tech - IT</p>
+      <p>Roll No: 21IT1012</p>
+      <p>1st Year</p>
+    </div>
+
+    <div class="card">
+      <div class="avatar">RK</div>
+      <h3>Rohit Kumar</h3>
+      <p>B.Tech - ECE</p>
+      <p>Roll No: 21EC1009</p>
+      <p>1st Year</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
